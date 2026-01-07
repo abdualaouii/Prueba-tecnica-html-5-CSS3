@@ -1,0 +1,151 @@
+/* =========================
+   Responsive (Tablet + Mobile)
+   ========================= */
+
+/* Tablet */
+@media (max-width: 992px) {
+
+  header {
+    padding: 1.2rem;
+
+    ul {
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+  }
+
+  main {
+    .hero-section {
+      padding: 3.5rem 1.5rem;
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .info,
+    .main-img {
+      width: 100%;
+    }
+
+    .info {
+      align-items: center;
+
+      h2 {
+        font-size: 2.2rem;
+      }
+
+      p {
+        max-width: 700px;
+      }
+    }
+
+    .info-boxes {
+      flex-direction: column;
+      gap: 2rem;
+      margin-top: 60px;
+      margin-bottom: 60px;
+    }
+
+    .box-info {
+      img {
+        width: 180px;
+      }
+    }
+  }
+
+  .section3 {
+    .box-gallery {
+      width: 100%;
+    }
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+
+  header {
+    div {
+      gap: 0.8rem;
+    }
+
+    img {
+      width: 70px;
+    }
+
+    h1 {
+      font-size: 1.2rem;
+      text-align: center;
+    }
+
+    ul {
+      gap: 1rem;
+
+      li {
+        font-size: 1rem;
+      }
+    }
+  }
+
+  main {
+    .hero-section {
+      padding: 2.5rem 1rem;
+      gap: 2rem;
+    }
+
+    .info {
+      h2 {
+        font-size: 1.8rem;
+      }
+
+      p {
+        font-size: 1rem;
+        line-height: 1.7rem;
+      }
+
+      button {
+        width: 100%;
+        max-width: 260px;
+        justify-content: center;
+      }
+    }
+
+    .info-boxes {
+      padding: 1.5rem 1rem 3rem;
+    }
+
+    .box-info {
+      padding: 1.5rem;
+
+      img {
+        width: 140px;
+      }
+    }
+  }
+
+  .section3 {
+    padding: 0 1rem 3rem;
+
+    .box-gallery {
+      width: 100%;
+      flex-direction: column;
+      gap: 1rem;
+
+      .gallery-text,
+      .gallery-img {
+        width: 100%;
+      }
+
+      .gallery-img {
+        img {
+          width: 100%;
+        }
+      }
+    }
+  }
+
+  footer {
+    height: auto;
+    padding: 1.5rem 1rem;
+    text-align: center;
+  }
+}
